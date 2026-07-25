@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: WCollections|cFF00B0E8 [Dressing Room]|r
+## Title-ruRU: WCollections|cFF00B0E8 [Примерочная]|r
+## Notes: Adds support for new features to the Dressing Room UI
+## Notes-ruRU: Добавлеяет поддержку новых возможностей в интерфейс Примерочной
+## Dependencies: WCollections
+## X-Part-Of: WCollections
+
+..\WCollections\Interface\FrameXML\DressUpFrames.xml
